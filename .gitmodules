@@ -1,0 +1,6 @@
+[submodule "externals/natl"]
+	path = externals/natl
+	url = https://github.com/josiahlucerodev/natl
+[submodule "externals/nactemplate"]
+	path = externals/nactemplate
+	url = https://github.com/josiahlucerodev/nactemplate

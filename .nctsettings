@@ -1,0 +1,34 @@
+{
+	"projects": [
+		{
+			"name": "euclase",
+			"srcDirs": [ "euclase/euclase" ],
+			"excludeDirs": [],
+			"excludeFiles": [],
+			"moduleOutput": "euclase/modules",
+			"srcListOutput": "euclase/CMakeSources.cmake",
+
+			"copyFiles": [],
+			"allFileName": "all",
+
+			"cppHeaderExts": [ "hpp", "h" ],
+			"cppSourceExts": [ "cpp" ],
+			"cppModuleInterfaceExt": "ixx",
+			"cppModuleImplementationExt": "cppm"
+		},
+		{
+			"name": "tests",
+			"srcDirs": [ "tests/" ],
+			"excludeDirs": [ "" ],
+			"excludeFiles": [ "" ],
+			"copyFiles": [ "" ],
+			"moduleOutput": "tests/modules",
+			"allFileName": "all",
+
+			"cppHeaderExts": [ "hpp", "h" ],
+			"cppSourceExts": [ "cpp" ],
+			"cppModuleInterfaceExt": "ixx",
+			"cppModuleImplementationExt": "cppm"
+		}
+	]
+}
